@@ -1,0 +1,104 @@
+/* ==========================================================================
+   THEME - BURGUNDY + SEAFOAM
+   EDIT THIS FILE TO RECOLOR THE WHOLE SITE
+   --------------------------------------------------------------------------
+   Every color on the site comes from the variables below. Change a hex value,
+   save, and the page updates. Nothing else needs touching.
+   ========================================================================== */
+
+:root {
+  /* ---------- 1. PAGE BACKGROUND ----------
+     The big area behind everything (the deep burgundy). */
+  --color-page-bg: #6b2a35;
+
+  /* ---------- 2. PANEL BACKGROUND ----------
+     The lighter fill inside every box (menus, article area, sidebars).
+     The pale seafoam. */
+  --color-panel-bg: #bcd8d3;
+
+  /* ---------- 3. PANEL BORDER + DROP SHADOW ----------
+     The dark outline and hard offset shadow around each box. */
+  --color-panel-border: #2e1015;
+  --color-panel-shadow: #3f161f;
+
+  /* ---------- 4. MAIN HEADING BAR ----------
+     The strip that labels the big boxes ("shows", "schedule"...). */
+  --color-heading-bar: #6b2a35;
+  --color-heading-bar-text: #d8ebe7;
+
+  /* ---------- 5. NAV MENU BARS ----------
+     The rows in the left-hand "getting around" menu. */
+  --color-nav-bar: #4a1a24;
+  --color-nav-bar-hover: #9a3346;
+  --color-nav-bar-text: #d8ebe7;
+
+  /* ---------- 6. FEATURE BOXES ----------
+     The labels ("microsite", "family photos") and their body fill. */
+  --color-feature-label: #8c3a48;
+  --color-feature-label-text: #eaf5f2;
+  --color-feature-body: #6b2a35;
+  --color-feature-body-text: #d8ebe7;
+
+  /* ---------- 7. TEXT ---------- */
+  --color-text: #2a1015;          /* body copy */
+  --color-headline: #4a1a24;      /* big page title + sub-headline */
+  --color-link: #6b2a35;          /* normal links */
+  --color-link-hover: #a33a4d;    /* links when hovered */
+  --color-link-visited: #7a4a52;
+
+  /* ---------- 8. PROMO BANNER ----------
+     The block next to the headline. */
+  --color-promo-bg: #d8ebe7;
+  --color-promo-text: #2a1015;
+  --color-promo-accent: #6b2a35;
+
+  /* ---------- 9. AD SLOTS ----------
+     The rectangles at the very top. */
+  --color-ad-bg: #3a1119;
+  --color-ad-text: #a9c4bf;
+
+  /* ---------- 10. LOGO ---------- */
+  --color-logo-bg: #d8ebe7;
+  --color-logo-text: #6b2a35;
+
+  /* ---------- 11. FORM CONTROLS ----------
+     Dropdowns, text boxes and the little "go" buttons. */
+  --color-input-bg: #eaf5f2;
+  --color-input-text: #2a1015;
+  --color-button-bg: #a3c4be;
+  --color-button-text: #2a1015;
+
+  /* ---------- 12. DIVIDERS + SMALL DETAILS ---------- */
+  --color-divider: #6b2a35;       /* thin line above the audio/video box */
+  --color-bullet: #6b2a35;        /* the little arrows beside list items */
+
+  /* ---------- 13. FOOTER ----------
+     Bottom strip of links. */
+  --color-footer-bg: #4a1a24;
+  --color-footer-text: #d8ebe7;
+
+  /* ---------- 14. IMAGE PLACEHOLDERS ----------
+     Colors cycled through the placeholder pictures. Swap in real images
+     in src/content.ts and these stop being used. */
+  --color-placeholder-1: #6b2a35;
+  --color-placeholder-2: #7fa9a2;
+  --color-placeholder-3: #a85a68;
+
+  /* ---------- 15. BREADCRUMB (links sitting directly on the page bg) ----------
+     Must contrast with group 1, or the breadcrumb disappears. */
+  --color-breadcrumb-link: #d8ebe7;
+  --color-breadcrumb-link-hover: #ffffff;
+
+  /* ---------- 16. ASCII BLOCK ----------
+     The monospace text box. Classic terminal look by default. */
+  --color-ascii-bg: #2e1015;
+  --color-ascii-text: #bcd8d3;
+  --color-ascii-border: #6b2a35;
+
+  /* ---------- NON-COLOR TWEAKS ---------- */
+  --font-main: Verdana, Tahoma, Geneva, sans-serif;
+  --font-mono: "Courier New", Courier, monospace;
+  --font-size-base: 11px;
+  --font-size-ascii: 10px;
+  --page-max-width: 1000px;
+}
