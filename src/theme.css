@@ -1,0 +1,89 @@
+/* ==========================================================================
+   THEME - EDIT THIS FILE TO RECOLOR THE WHOLE SITE
+   --------------------------------------------------------------------------
+   Every color on the site comes from the variables below. Change a hex value,
+   save, and the page updates. Nothing else needs touching.
+   ========================================================================== */
+
+:root {
+  /* ---------- 1. PAGE BACKGROUND ----------
+     The big lilac area behind everything. */
+  --color-page-bg: #a58bb1;
+
+  /* ---------- 2. PANEL BACKGROUND ----------
+     The lighter fill inside every box (menus, article area, sidebars). */
+  --color-panel-bg: #b9a0c5;
+
+  /* ---------- 3. PANEL BORDER + DROP SHADOW ----------
+     The dark outline and hard offset shadow around each box. */
+  --color-panel-border: #3b2543;
+  --color-panel-shadow: #5c4466;
+
+  /* ---------- 4. MAIN HEADING BAR ----------
+     The red strip that labels the big boxes ("shows", "schedule"...). */
+  --color-heading-bar: #8f0b1d;
+  --color-heading-bar-text: #ffffff;
+
+  /* ---------- 5. NAV MENU BARS ----------
+     The dark plum rows in the left-hand "getting around" menu. */
+  --color-nav-bar: #6a1237;
+  --color-nav-bar-hover: #b3173f;
+  --color-nav-bar-text: #ffffff;
+
+  /* ---------- 6. FEATURE BOXES ----------
+     The plum labels ("microsite", "family photos") and their body fill. */
+  --color-feature-label: #7a1a45;
+  --color-feature-label-text: #ffffff;
+  --color-feature-body: #6e3b78;
+  --color-feature-body-text: #ffffff;
+
+  /* ---------- 7. TEXT ---------- */
+  --color-text: #1d1022;          /* body copy */
+  --color-headline: #1d1022;      /* big page title + sub-headline */
+  --color-link: #2a0f5c;          /* normal links */
+  --color-link-hover: #b3173f;    /* links when hovered */
+  --color-link-visited: #4a2a73;
+
+  /* ---------- 8. PROMO BANNER ----------
+     The orange logo block next to the headline. */
+  --color-promo-bg: #f28a1a;
+  --color-promo-text: #101010;
+  --color-promo-accent: #ffffff;
+
+  /* ---------- 9. AD SLOTS ----------
+     The black rectangles at the very top. */
+  --color-ad-bg: #000000;
+  --color-ad-text: #8a8a8a;
+
+  /* ---------- 10. LOGO ---------- */
+  --color-logo-bg: #ffffff;
+  --color-logo-text: #101010;
+
+  /* ---------- 11. FORM CONTROLS ----------
+     Dropdowns, text boxes and the little "go" buttons. */
+  --color-input-bg: #ffffff;
+  --color-input-text: #101010;
+  --color-button-bg: #d9d2de;
+  --color-button-text: #101010;
+
+  /* ---------- 12. DIVIDERS + SMALL DETAILS ---------- */
+  --color-divider: #8f0b1d;       /* thin line above the audio/video box */
+  --color-bullet: #3b2543;        /* the little arrows beside list items */
+
+  /* ---------- 13. FOOTER ----------
+     Bottom strip of links. */
+  --color-footer-bg: #a58bb1;
+  --color-footer-text: #1d1022;
+
+  /* ---------- 14. IMAGE PLACEHOLDERS ----------
+     Colors cycled through the placeholder pictures. Swap in real images
+     in src/content.ts and these stop being used. */
+  --color-placeholder-1: #d13b6b;
+  --color-placeholder-2: #3b6bd1;
+  --color-placeholder-3: #e0b02a;
+
+  /* ---------- NON-COLOR TWEAKS ---------- */
+  --font-main: Verdana, Tahoma, Geneva, sans-serif;
+  --font-size-base: 11px;
+  --page-max-width: 1000px;
+}
