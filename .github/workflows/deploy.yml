@@ -2,7 +2,7 @@ name: Deploy to GitHub Pages
 
 on:
   push:
-    branches: [new-version]   # change if your default branch has another name
+    branches: [main]   # change if your default branch has another name
   workflow_dispatch:    # lets you also run it manually from the Actions tab
 
 permissions:
