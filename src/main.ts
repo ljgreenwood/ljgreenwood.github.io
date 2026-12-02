@@ -1,26 +1,27 @@
 import "./theme.css";
 import "./style.css";
-import { site, leftColumn, rightColumn, article, teaser, footer } from "./content";
-import { esc, links, panel, placeholder, playIcon } from "./render";
+import { site, leftColumn, rightColumn, article, teaser, footer, asciiBlock } from "./content";
+import { esc, links, panel, placeholder, playIcon, asciiPanel } from "./render";
 
 function header(): string {
   return `
   <header class="header">
     <div class="logo">${esc(site.name)}<small>${esc(site.tagline)}</small></div>
     ${site.adSlots.map((t) => `<div class="ad">${esc(t)}</div>`).join("")}
-  </header>
-  <nav class="breadcrumb" aria-label="Breadcrumb">
-    ${site.breadcrumb.map((b) => `<a href="${esc(b.href)}">${esc(b.label)}</a>`).join(" &raquo; ")}
-  </nav>`;
+  </header>`;
+  // <nav class="breadcrumb" aria - label="Breadcrumb" >
+  //   ${ site.breadcrumb.map((b) => `<a href="${esc(b.href)}">${esc(b.label)}</a>`).join(" &raquo; ") }
+  // </nav>`;
 }
 
 function channelPicker(): string {
-  return `<form class="field-row" data-noop>
-    <select aria-label="Channel">${leftColumn.channels
+  return `< form class="field-row" data - noop >
+    <select aria - label="Channel" > ${leftColumn.channels
       .map((c) => `<option>${esc(c)}</option>`)
-      .join("")}</select>
-    <button class="go-btn" type="submit">GO</button>
-  </form>${links([{ label: "schedule", href: "#" }], "link-list compact")}`;
+      .join("")
+    } </select>
+    < button class="go-btn" type = "submit" > GO </button>
+      </form>${links([{ label: "schedule", href: "#" }], "link-list compact")}`;
 }
 
 function left(): string {
@@ -28,13 +29,14 @@ function left(): string {
     ${panel("getting around", links(leftColumn.gettingAround, "nav-list"), "")}
     ${panel("schedule", channelPicker())}
     ${panel(
-      "search site for...",
-      `<form class="field-row" data-noop>
+    "search site for...",
+    `<form class="field-row" data-noop>
          <input type="text" aria-label="Search" />
          <button class="go-btn" type="submit">SEARCH</button>
        </form>${links(leftColumn.searchLinks, "link-list compact")}`,
-    )}
+  )}
     ${panel("be part of", links(leftColumn.beAPart))}
+    ${asciiPanel(asciiBlock.title, asciiBlock.art)}
   </aside>`;
 }
 
@@ -42,15 +44,15 @@ function right(): string {
   return `<aside class="col">
     ${panel("schedule", channelPicker())}
     ${panel(
-      "current shows",
-      links(rightColumn.currentShows) +
-        links([{ label: rightColumn.moreShowsLabel, href: "#" }]),
-    )}
+    "current shows",
+    links(rightColumn.currentShows) +
+    links([{ label: rightColumn.moreShowsLabel, href: "#" }]),
+  )}
     ${panel(
-      "more presenters",
-      links(rightColumn.presenters) +
-        links([{ label: rightColumn.morePresentersLabel, href: "#" }]),
-    )}
+    "more presenters",
+    links(rightColumn.presenters) +
+    links([{ label: rightColumn.morePresentersLabel, href: "#" }]),
+  )}
   </aside>`;
 }
 
@@ -114,9 +116,10 @@ if (!app) throw new Error("#app element not found");
 
 app.innerHTML = `<div class="page">
   ${header()}
-  <div class="layout">${left()}${main()}${right()}</div>
-  ${footerBar()}
 </div>`;
+
+// <div class="layout">${left()}${main()}${right()}</div>
+// ${footerBar()}
 
 // Demo forms do nothing - remove this once you wire up real behavior.
 app.querySelectorAll<HTMLFormElement>("form[data-noop]").forEach((f) =>

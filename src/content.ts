@@ -12,15 +12,15 @@ export interface Story {
 }
 
 export const site = {
-  name: "Wavelength",
-  tagline: "television",
-  title: "THE MOONBEAMS",
-  breadcrumb: [
-    { label: "Home", href: "#" },
-    { label: "Shows And Presenters Homepage", href: "#" },
-    { label: "The Moonbeams", href: "#" },
-  ] as LinkItem[],
-  adSlots: ["advertisement", "advertisement"],
+  name: "Lucas Greenwood",
+  tagline: "site in the net of sites",
+  title: "xxxx",
+  // breadcrumb: [
+  //   { label: "Home", href: "#" },
+  //   { label: "Shows And Presenters Homepage", href: "#" },
+  //   { label: "The Moonbeams", href: "#" },
+  // ] as LinkItem[],
+  adSlots: ["ad", "ad"],
 };
 
 export const leftColumn = {
@@ -115,3 +115,25 @@ export const footer: LinkItem[][] = [
     { label: "legal", href: "#" },
   ],
 ];
+
+// ---------------------------------------------------------------------------
+// ASCII BLOCK - paste any monospace text art between the backticks.
+// Keep lines under ~24 characters for the side columns (about 80 for the
+// main column). Backslashes are fine inside String.raw.
+// ---------------------------------------------------------------------------
+export const asciiBlock = {
+  title: "ascii corner",
+  art: String.raw`
+         *
+        ***
+ ***************
+   ***********
+     *******
+    ****-****
+   ***     ***
+  **         **
+
+  now playing:
+  burgundy fm
+`,
+};

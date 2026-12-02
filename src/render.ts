@@ -32,3 +32,12 @@ export function placeholder(w: number, h: number, n: 1 | 2 | 3, label = ""): str
 export function playIcon(): string {
   return `<svg viewBox="0 0 24 28" aria-hidden="true"><rect width="24" height="28" fill="var(--color-nav-bar)"/><polygon points="8,7 18,14 8,21" fill="var(--color-nav-bar-text)"/></svg>`;
 }
+
+/**
+ * Panel holding preformatted ASCII text. Whitespace is preserved exactly and
+ * the text is escaped, so characters like < and & are safe to use.
+ */
+export function asciiPanel(title: string, art: string): string {
+  const text = art.replace(/^\n+|\s+$/g, "");
+  return panel(title, `<pre class="ascii" aria-label="ASCII art">${esc(text)}</pre>`, "ascii-body");
+}

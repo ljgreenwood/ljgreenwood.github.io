@@ -212,3 +212,24 @@ input[type="text"] { flex: 1; }
   .story { grid-template-columns: 1fr; }
   .footer { grid-template-columns: 1fr; }
 }
+
+/* ---------- Breadcrumb sits on the page background ---------- */
+.breadcrumb, .breadcrumb a, .breadcrumb a:visited { color: var(--color-breadcrumb-link); }
+.breadcrumb a:hover { color: var(--color-breadcrumb-link-hover); }
+
+/* ---------- ASCII block ----------
+   Fits ~24 characters across in the side columns, ~80 in the main column. */
+.ascii-body { padding: 4px; }
+.ascii {
+  margin: 0;
+  padding: 6px;
+  background: var(--color-ascii-bg);
+  color: var(--color-ascii-text);
+  border: 1px solid var(--color-ascii-border);
+  font-family: var(--font-mono);
+  font-size: var(--font-size-ascii);
+  line-height: 1.15;
+  white-space: pre;
+  overflow-x: auto;
+  tab-size: 4;
+}
